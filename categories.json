@@ -1,0 +1,57 @@
+{
+  "Tehnoloogia": [
+    "tech", "tehnoloogia", "it", "programmeerimine", "kood", "dev", "linux", "windows", "android", "ios", "mac", "arvuti", "tarkvara", "riistvara", "veeb", "internet", "andmed", "kiip",
+    "e-riik", "ID-kaart", "mobiil-ID", "Smart-ID", "x-tee", "e-residentsus", "digiallkiri", "krüptovaluuta", "plokiahel", "tehisintellekt", "robootika", "start-up", "inkubaator", "Lift99", "Tehnopol", "Tartu Teaduspark", "e-kool", "e-tervis", "andmekaitse", "krüpteerimine"
+  ],
+  "Mängud": [
+    "mäng", "game", "play", "gaming", "gamer", "mmo", "rpg", "fps", "battle", "clash", "clan", "server", "steam", "xbox", "playstation", "nintendo", "esport",
+    "lauamäng", "kaardimäng", "Discgolf", "Discgolfi park", "mobiilimäng", "Eesti mänguarendus", "No More Robots", "Death Crown", "Teet Kask", "Tanki Online", "Batuut", "Lõvikuningas", "Vihmapiisad", "kohalik LAN", "mängupulm", "GameDev Estonia", "Mängude öö", "Comicon"
+  ],
+  "Sport": [
+    "sport", "jalgpall", "korvpall", "pesapall", "tennis", "sulgpall", "ujumine", "kergejõustik", "rattasport", "suusatamine", "jäähoki", "sõudmine", "matkamine",
+    "eesti sport", "olümpia", "tänavajalgpall", "saalihoki", "võrkpall", "käsipall", "vehklemine", "maadlus", "tõstmine", "triatlon", "discgolf", "kelgutamine", "jääpurjetamine", "suusahüpped", "Taliharjutus", "Tartu Rattaralli", "Haapsalu Rahvajooks", "SEB Tallinna Maraton", "Eesti Jalgpalli Liit"
+  ],
+  "Muusika": [
+    "muusika", "music", "laul", "band", "orkester", "koor", "klubi", "festival", "kontsert", "meloodia", "pill", "kitarr", "trummid", "klahv",
+    "laulupidu", "regilaul", "rahvamuusika", "pärimusmuusika", "Viljandi Pärimusmuusika Festival", "Tallinn Music Week", "Jazzkaar", "Pimedate Ööde filmifestival", "Eesti Laul", "Kukerpillid", "Metsatöll", "Trad.Attack!", "NOËP", "Karl-Erik Taukar", "Ewert and The Two Dragons", "Curly Strings", "Zetod", "seto leelo", "tantsupidu"
+  ],
+  "Kunst": [
+    "kunst", "art", "maali", "skulptuur", "disain", "fotograafia", "foto", "galerii", "näitus", "graafika", "illustratsioon", "käsitöö",
+    "eesti kunst", "KUMU", "Kadrioru kunstimuuseum", "Tartu Kunstimuuseum", "Viljandi kunstikool", "EKA", "Eesti Kunstiakadeemia", "nüüdiskunst", "poster", "tänavakunst", "Pallase galerii", "Tartu kunstikuu", "keraamika", "tekstiilikunst", "nahakunst", "sepikunst", "rahvarõivad", "puitarhitektuur", "Konrad Mägi", "Lydia Koidula"
+  ],
+  "Haridus": [
+    "haridus", "õpe", "kool", "ülikool", "akadeemia", "kursus", "tudeng", "õpetaja", "teadus", "uurimine", "labor", "raamat",
+    "eesti haridus", "Tartu Ülikool", "Tallinna Ülikool", "Tallinna Tehnikaülikool", "Eesti Maaülikool", "Küberkaitse akadeemia", "e-kool", "Stuudium", "õpiveeb", "haridustehnoloogia", "TÜ akadeemiline", "teaduskool", "Teaduskeskus AHHAA", "Tartu observatoorium", "Eesti Teaduste Akadeemia", "õpetajate päev", "koolivaheaeg", "lõpueksam", "riigieksam"
+  ],
+  "Äri": [
+    "äri", "business", "ettevõte", "töö", "karjäär", "investeering", "startup", "müük", "turg", "finants", "raha", "pank",
+    "e-residentsus", "ettevõtlus", "maksuamet", "LHV", "Swedbank", "SEB", "Coop Pank", "Töötukassa", "idufirma", "Garage48", "sTARTUp Day", "Latitude59", "Prototron", "Eesti Kaubandus-Tööstuskoda", "Teenusmajanduse Koda", "töötuba", "töökuulutus", "CV", "motivatsioonikiri", "LinkedIn Eesti", "firma pidamine"
+  ],
+  "Meelelahutus": [
+    "meelelahutus", "entertainment", "film", "kino", "televisioon", "saade", "komöödia", "drama", "ulme", "animatsioon", "kuulsus",
+    "Eesti film", "PÖFF", "Tartu Rakett 69", "Kino Sõprus", "Apollo Kino", "Forum Cinemas", "TV3", "Kanal 2", "ETV", "ERR", "Vikerraadio", "Müstiline Venemaa", "Tujurikkuja", "Wremja", "Kreisiraadio", "Su nägu kõlab tuttavalt", "Eesti Laul", "Tartuff", "Viljandi Folk", "Arvamusfestival", "stand-up", "Rainer Sarnet", "Mait Malmsten"
+  ],
+  "Ohtlik": [
+    "weed", "kush", "bob", "grass", "marryjane", "thc", "hash", "pollen", "cali", "edibles", "gummies",
+    "cocaine", "coke", "cc", "coco", "snow", "fishscale", "stamp",
+    "amphetamine", "amph", "amf", "speed", "paste",
+    "mdma", "xtc", "ecstasy", "pills", "pingas",
+    "meph", "4mmc", "3mmc", "meow", "mmc",
+    "meth", "crystal",
+    "apvp", "alpha-pvp", "pvp", "ufo" "uff",
+    "lsd", "acid", "tabs", "blotters",
+    "shrooms", "magic mushrooms",
+    "2cb", "chimera", "em_arti", "himera", "ximera"
+    "dmt",
+    "ketamine", "keta", "ket", "special k",
+    "rxmeds", "pharma",
+    "xanax", "xnx", "bars", "alpro", "alprazolam", "clonaz", "zopiclone", "amitryp", "lyrica", "prega",
+    "subutex", "bo",
+    "viagra", "cialis", "steroids", "peptides",
+    "vape", "cart", "him", "verif", "snus", "cigs",
+    "alcohol", "alko",
+    "bulk", "opt", "wholesale",
+    "drop", "dead drop", "dd", "ready drops", "autoshop", "24/7", "kiosk",
+    "sirena", "sirena", "safemarket", "cuba", "alien", "walle", "crash", "ghost", "posto", "fast rabbit", "chapo", "coffee", "utopia", "cyber", "ted hustler", "tasmanian"
+  ]
+}
